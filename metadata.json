@@ -1,0 +1,5 @@
+{
+  "name": "Dairy Manager PWA",
+  "description": "A mobile-first dairy shop management prototype for tracking milk collection, sales, and inventory.",
+  "requestFramePermissions": []
+}
